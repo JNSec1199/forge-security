@@ -1,7 +1,7 @@
 """Rails framework adapter for The Forge.
 
-Extracted from 8am Arena's attack_generator.py and generative_red.py.
-Provides Rails-specific attack templates, detection rules, and LLM context.
+Provides Rails-specific attack templates, detection rules, and LLM context
+for adversarial co-evolution against multi-tenant Rails applications.
 """
 
 import os
