@@ -137,5 +137,5 @@ The Forge is built on two foundational ideas:
 - **Karpathy's Autoresearch Loop** — Self-improving research through automated iteration
 - **Google Vizier** — Bayesian optimization with Gaussian Process + Expected Improvement
 
-Originally developed as an internal tool at [8am](https://8am.com) for adversarial
+Originally developed as an internal tool for adversarial
 hardening of multi-tenant Rails security rules.
