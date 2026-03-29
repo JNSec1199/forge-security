@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "forge-security"
+version = "0.1.0"
+description = "Adversarial co-evolution engine for battle-hardening security scanning rules"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Jason Nichols", email = "jason@jnsec.dev"},
+]
+keywords = ["security", "sast", "adversarial", "bayesian-optimization", "scanning"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+    "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "pyyaml>=6.0",
+    "click>=8.0",
+    "rich>=13.0",
+]
+
+[project.optional-dependencies]
+openai = ["openai>=1.0"]
+anthropic = ["anthropic>=0.30"]
+all = ["openai>=1.0", "anthropic>=0.30"]
+dev = ["pytest>=7.0", "ruff>=0.3"]
+
+[project.scripts]
+forge = "forge.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/JNSec1199/forge"
+Repository = "https://github.com/JNSec1199/forge"
+Issues = "https://github.com/JNSec1199/forge/issues"
+
+[tool.setuptools.packages.find]
+include = ["forge*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
